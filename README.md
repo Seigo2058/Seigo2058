@@ -2,7 +2,7 @@
 
 **Webアプリケーションエンジニア志望**｜北海道情報大学 情報メディア学部 情報メディア学科（2028年卒業予定）・安田研究室 21期生
 
-[ポートフォリオサイト](https://portfolio-beta-gold-4t2jjvy782.vercel.app)
+[ポートフォリオサイト](https://seigo-yoshinaga.dev)
 
 ## 強み
 
